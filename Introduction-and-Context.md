@@ -2,10 +2,10 @@
 
 # Business opportunities
 Currently, information is of the utmost importance and in the world of computing it is no exception. Big data is an example of where projects are going. To understand big data we have to understand its 5 v.
-1. Volume: is the base of the pyramid. The volume of data that companies handle skyrockets around 2012, when more than three trillion pieces of data begin to be collected daily, "and from then on that volume doubles approximately every forty months," [Herencia](https://www.linkedin.com/in/oscar-herencia-rodrigo-4813516/) explained.
-2. Speed: In addition to handling data, companies need that information to flow quickly, as close to immediacy as possible.
+1. **Volume**: is the base of the pyramid. The volume of data that companies handle skyrockets around 2012, when more than three trillion pieces of data begin to be collected daily, "_and from then on that volume doubles approximately every forty months_" [Herencia](https://www.linkedin.com/in/oscar-herencia-rodrigo-4813516/) explained.
+2. **Speed**: In addition to handling data, companies need that information to flow quickly, as close to immediacy as possible.
 3. Variety: The third vee of big data is variety. A company can collect data from multiple sources: from its own devices to mobile GPS or what is said on social networks. 
-4. Truthfulness: The fourth uve is truthfulness, which in this context is equivalent to quality. 
+4. **Truthfulness**: The fourth uve is truthfulness, which in this context is equivalent to quality. 
 5. Value: Finally, at the top of the big data pyramid reigns the V of value, that is, the ability to transform all that tsunami of data into business. 
 # Project description
 
