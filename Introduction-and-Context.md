@@ -17,7 +17,12 @@ This project is based on a web that will dynamically show a map with the respect
 ## Bibliography
 ## Problem you want to address
 Currently there is a lot of information on pollution and we intend to use official data from public organizations to visually show what they represent. 
-
+## Data sources
+## Data structure
+## Actors
+## Goals
+## Technologies
+## Mockup of the main page
 # Occupational Safety and Health
 
 
