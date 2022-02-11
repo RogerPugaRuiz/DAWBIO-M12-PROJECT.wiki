@@ -15,7 +15,8 @@ One of the sectors that generates more data and we found the idea interesting wa
 ## Introduction
 This project is based on a web that will dynamically show a map with the respective pollution, we intend to clearly show the difference in pollution over time and health problems. 
 ## Bibliography
-##
+## Problem you want to address
+Currently there is a lot of information on pollution and we intend to use official data from public organizations to visually show what they represent. 
 
 # Occupational Safety and Health
 
