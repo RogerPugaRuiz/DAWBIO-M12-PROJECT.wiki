@@ -23,7 +23,6 @@ Currently there is a lot of information on pollution and we intend to use offici
 ## Goals
 ## Technologies
 ## Mockup of the main page
-![](/home/roger/Downloads/Home_State 1.png)
 # Occupational Safety and Health
 ## risks and measures
 
