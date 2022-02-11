@@ -9,6 +9,8 @@ Currently, information is of the utmost importance and in the world of computing
 5. Value: Finally, at the top of the big data pyramid reigns the V of value, that is, the ability to transform all that tsunami of data into business. 
 
 One of the sectors that generates more data and we found the idea interesting was the growing demand for pollution control in public organizations. These organizations usually have data transparency and, since they do not contain personal information, they are perfect for Big Data. 
+![Imagen de la piramide de Big Data](https://www.gvam.es/wp-content/uploads/2018/07/2018-Piramide-BigData-Museos-GVAM-2.jpg)
+
 # Project description
 
 # Occupational Safety and Health
