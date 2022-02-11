@@ -24,5 +24,18 @@ Currently there is a lot of information on pollution and we intend to use offici
 ## Technologies
 ## Mockup of the main page
 # Occupational Safety and Health
+## risks and measures
+
+    1. Commuting accident: Do not exceed the speed limit and try to be attentive.
+    2. falls: signal that a floor is slippery and not run through the corridors.
+    3. falling objects: do not leave heavy objects at a great height
+    4. electrical contacts: keep wires unpeeled and out of contact.
+    5. cuts and punctures: Avoid sharp areas or objects
+    6. Mental fatigue: rest your eyes and mind every 30 minutes it is advisable to have a window where you can see the horizon
+    7. Postural fatigue: avoid having a position for a long time and alternate between sitting and standing, use a chair that adapts to the contour of the back.
+    8. Bumps or bumps against stationary objects: Avoid objects in the corridor and if it is not possible to properly signal
+    9. Fire: Inform about the measures to be taken in case of fire and know the emergency exits avoiding panic.
+    10. Overexertion: Knowing your limits and not wanting to cover more than necessary, it is important to properly manage the work.
+
 
 
