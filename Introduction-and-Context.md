@@ -12,6 +12,10 @@ One of the sectors that generates more data and we found the idea interesting wa
 ![Imagen de la piramide de Big Data](https://www.gvam.es/wp-content/uploads/2018/07/2018-Piramide-BigData-Museos-GVAM-2.jpg)
 
 # Project description
+## Introduction
+This project is based on a web that will dynamically show a map with the respective pollution, we intend to clearly show the difference in pollution over time and health problems. 
+## Bibliography
+##
 
 # Occupational Safety and Health
 
